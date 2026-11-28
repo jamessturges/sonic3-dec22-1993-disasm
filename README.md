@@ -6,9 +6,23 @@ Any and all content presented in this repository is presented for informational,
 
 # Sonic the Hedgehog 3 (Dec 22, 1993 Demo) Disassembly
 
-A bit-perfect, labeled Macro Assembler AS (`asl`) split disassembly of the **December 22, 1993 prototype / Winter CES 1994 demo** of *Sonic the Hedgehog 3* for the Sega Mega Drive / Genesis.
+A bit-perfect, labeled Macro Assembler AS (`asl`) split disassembly of **`Sonic The Hedgehog 3 (Dec 22, 1993 demo).bin`** (cartridge label **`Sonic 3 CES 12/22/93`**, also known as the **Winter CES 1994 prototype** or **[Sonic 3 Special Stage Demo](https://tcrf.net/Proto:Sonic_the_Hedgehog_3/Sonic_3_Special_Stage_Demo)** on The Cutting Room Floor), released by [Hidden Palace](https://hiddenpalace.org/Sonic_The_Hedgehog_3_(Dec_22,_1993_demo)) during *A Blue Sphere Thanksgiving* from the collection of former Sega Technical Institute director Roger Hector.
 
 Compiled roughly one month **after** retail *Sonic 3* was finalized (Nov 20, 1993), this 1 MB cartridge strips regular zones to showcase the Blue Spheres Special Stages—while inadvertently preserving a snapshot of Sega Technical Institute's active **4 MB combined *Sonic 3 & Knuckles* development codebase** from late December 1993.
+
+## ROM Identification
+
+| Field | Value |
+|---|---|
+| **Release Name** | `Sonic The Hedgehog 3 (Dec 22, 1993 demo).bin` |
+| **Cartridge Label** | `Sonic 3 CES 12/22/93` |
+| **TCRF Article** | [`Proto:Sonic_the_Hedgehog_3/Sonic_3_Special_Stage_Demo`](https://tcrf.net/Proto:Sonic_the_Hedgehog_3/Sonic_3_Special_Stage_Demo) |
+| **Hidden Palace** | [`Sonic The Hedgehog 3 (Dec 22, 1993 demo)`](https://hiddenpalace.org/Sonic_The_Hedgehog_3_(Dec_22,_1993_demo)) |
+| **Size** | 1,048,576 bytes (1 MB / 8 Mbit) |
+| **CRC32** | `f3243231` |
+| **MD5** | `9fb6fbc9911767ca9df4d27cb577530f` |
+| **SHA-1** | `bf762d4cd8af3bf6367f3ff70d93ed235ade8f7d` |
+| **SHA-256** | `5dec3b623ce0171f802c93e5452d237f38aee6f210ae8ac676ece4542a21d731` |
 
 ---
 
