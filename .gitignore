@@ -1,0 +1,23 @@
+# ROM images & assembler build artifacts (never commit original or built ROMs)
+*.bin
+*.md
+*.gen
+*.smd
+*.p
+*.lst
+*.log
+*.h
+.DS_Store
+
+# Local reference & scratch directories
+references/
+scratch/
+tmp/
+.venv/
+
+# Track Markdown documentation & split disassembly assets required for bit-perfect builds
+!README.md
+!FINDINGS.md
+!General/**/*.bin
+!Levels/**/*.bin
+!Sound/**/*.bin
